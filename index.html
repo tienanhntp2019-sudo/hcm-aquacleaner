@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="HCM-AquaCleaner, đồ án thuyền thu gom rác cho kênh rạch hẹp tại TP.HCM.">
+<title>HCM-AquaCleaner | Đồ án FIT-HCMUS</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="assets/model-viewer.min.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><img class="mark" src="assets/hcmus.png" alt="" width="76" height="62"><span><b>FIT–HCMUS</b><small>Đồ án Kỹ năng mềm</small></span></a>
+<nav aria-label="Điều hướng chính"><a href="#van-de">Bối cảnh</a><a href="#thiet-ke">Thiết kế</a><a href="#van-hanh">Vận hành</a><a href="#nhom">Nhóm</a></nav>
+<a class="nav-demo" href="#demo">Video demo</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+<div class="intro"><p class="eyebrow"><span></span> NGUYÊN MẪU THUYỀN THU GOM RÁC</p>
+<h1>HCM-<br><em>AquaCleaner</em></h1>
+<p class="lead">Thuyền thu gom rác thông minh cho những đoạn kênh rạch hẹp và khó tiếp cận tại TP.HCM.</p>
+<div class="actions"><a class="button" href="#thiet-ke">Khám phá thiết kế</a><a class="outline" href="#demo">Xem demo</a></div>
+</div>
+<figure class="viewer">
+<div class="viewer-top"><span>MÔ HÌNH 3D</span><span>HCM-AquaCleaner</span></div>
+<model-viewer id="robot" src="assets/robot.glb" alt="Mô hình 3D thuyền thu gom rác HCM-AquaCleaner" camera-controls touch-action="pan-y" camera-orbit="35deg 68deg auto" shadow-intensity="1" exposure="1.15" interaction-prompt="none"></model-viewer>
+<p id="model-state" role="status" class="model-state">Đang tải mô hình…</p>
+<figcaption><span>Kéo để xoay · Cuộn hoặc chụm để zoom</span><button type="button" id="reset" disabled>Đặt lại</button></figcaption>
+</figure>
+</div>
+<div class="wrap specs"><div><strong>≈ 2 m</strong><span>Chiều dài dự kiến</span></div><div><strong>2 chế độ</strong><span>Tự động và thủ công</span></div><div><strong>80–90%</strong><span>Ngưỡng báo đầy dự kiến</span></div></div>
+</section>
+<section class="section wrap" id="van-de">
+<p class="eyebrow">BỐI CẢNH</p><h2>Rác mắc lại ở những nơi khó vớt</h2>
+<p class="section-lead">Tại rạch Lăng và kênh Hy Vọng, nhựa dùng một lần, túi nilon và lục bình dồn lại ở các đoạn hẹp, gầm cầu và dưới nhà sàn.</p>
+<div class="cards">
+<article><h3>Điểm kẹt khó tiếp cận</h3><p>Rác dạt vào mép bờ, len sâu dưới gầm cầu và các kết cấu sát mặt nước.</p></article>
+<article><h3>Điều kiện nước thay đổi</h3><p>Thủy triều làm mực nước lên xuống. Bùn cặn và rác nổi cản trở phương tiện thu gom.</p></article>
+<article><h3>Rủi ro khi vớt thủ công</h3><p>Công nhân và tình nguyện viên phải tiếp xúc với nước ô nhiễm khi thu gom ở các góc hẹp.</p></article>
+</div></section>
+<section class="section tinted" id="thiet-ke"><div class="wrap split">
+<div><p class="eyebrow">THIẾT KẾ</p><h2>Năm hệ thống trên một thân thuyền</h2><p class="section-lead">Thiết kế mô-đun dài khoảng 2 m, dành cho các đoạn kênh có ít không gian quay trở.</p><a class="text-link" href="#top">Quay lại mô hình 3D</a></div>
+<div class="systems">
+<details open><summary>Năng lượng</summary><p>Mái che gắn tấm pin mặt trời và khối pin lưu trữ cấp điện cho các hệ thống trên thuyền.</p></details>
+<details><summary>Di chuyển</summary><p>Hai bánh xe nước ở hai bên hông giúp thuyền di chuyển tại vùng có bùn cặn và giảm nguy cơ rác quấn vào cơ cấu đẩy.</p></details>
+<details><summary>Thu gom và xử lý rác</summary><p>Băng chuyền gai nghiêng đưa rác lên và cho nước thoát xuống. Dao cắt và bộ nén cơ học giảm thể tích rác trước khi đưa vào khoang tháo lắp nhanh.</p></details>
+<details><summary>Quan sát</summary><p>Camera IP68 và đèn LED hồng ngoại hỗ trợ quan sát góc khuất, truyền hình ảnh trực tiếp về người điều khiển.</p></details>
+<details><summary>Điều khiển và giám sát IoT</summary><p>Hệ điều khiển kép hỗ trợ bám bờ tự động hoặc lái bằng ứng dụng hay tay cầm. Cảm biến IoT theo dõi mức đầy của khoang.</p></details>
+</div></div></section>
+<section class="section wrap" id="van-hanh">
+<p class="eyebrow">VẬN HÀNH DỰ KIẾN</p><h2>Từ mép bờ về trạm trung chuyển</h2>
+<ol class="steps">
+<li><h3>Bám bờ tự động</h3><p>Cảm biến siêu âm giúp thuyền giữ khoảng cách với bờ kè, nơi rác thường dạt vào.</p></li>
+<li><h3>Lái vào góc khuất</h3><p>Người vận hành chuyển sang chế độ thủ công và dùng hình ảnh trực tiếp từ camera để lái.</p></li>
+<li><h3>Báo đầy và quay về</h3><p>Khi khoang đạt ngưỡng 80–90%, thuyền dự kiến gửi cảnh báo và quay về trạm để dỡ rác.</p></li>
+</ol></section>
+<section class="section demo" id="demo"><div class="wrap split">
+<div><p class="eyebrow">TRÌNH DIỄN</p><h2>Video vận hành</h2><p class="section-lead">Mục tiêu của nguyên mẫu là thu gom rác nổi để hỗ trợ khơi thông dòng chảy và giảm thời gian công nhân, tình nguyện viên phải làm việc trực tiếp trong nước ô nhiễm.</p></div>
+<div id="demo-player" class="video"><div><span aria-hidden="true">▶</span><strong>Video demo sẽ được bổ sung</strong></div></div>
+</div></section>
+<section class="section wrap" id="nhom">
+<p class="eyebrow">FIT–HCMUS</p><h2>Nhóm thực hiện</h2><p class="section-lead">Đồ án môn Kỹ năng mềm · Thông tin thành viên mẫu</p><div class="cards team" id="team"></div>
+</section>
+</main>
+<footer><div class="wrap foot"><b>HCM-AquaCleaner</b><span>Đồ án sinh viên · Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM</span><a href="#top">Về đầu trang</a></div></footer>
+</body></html>
