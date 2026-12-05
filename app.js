@@ -2,10 +2,11 @@
 const project = {
   demoVideo: "", // Ví dụ: "demo.mp4"
   members: [
-    { name: "Nguyễn Minh Anh", role: "Điều phối và nghiên cứu" },
-    { name: "Trần Gia Huy", role: "Thiết kế cơ khí và mô hình 3D" },
-    { name: "Lê Phương Linh", role: "Điều khiển và giám sát IoT" },
-    { name: "Phạm Hoàng Nam", role: "Truyền thông và trình bày" }
+    { name: "Lê Nhật Anh", role: "Điều hành" },
+    { name: "Lê Tiến Anh", role: "Thành viên" },
+    { name: "Nguyễn Doãn Phúc", role: "Thành viên" },
+    { name: "Lê Trần Tấn Lộc", role: "Thành viên" },
+    { name: "Đào Ngọc Quỳnh Anh", role: "Thành viên" }
   ]
 };
 
